@@ -89,7 +89,34 @@ width: 50%;
   height: 70%;
   object-fit: cover;
 }
-
+.info-section {
+  display: flex;
+  width: 100%;
+  gap: 60px;
+  flex-direction: column;
+  align-items: center;
+  height: 40vh;
+  justify-content: center;
+  padding: 20px 0px 60px 0px;
+}
+.info-container {
+  display: flex;
+  flex-direction: row;
+  gap: 35px;
+}
+.info-inner {
+  display: flex;
+  flex-flow: column wrap;
+  width: 277px;
+  justify-content: center;
+  align-items: center;
+  gap: 12px; 
+  text-align: center; 
+}
+.info-inner img {
+  width: 60px;
+  height: 60px;
+}
 
 
 
